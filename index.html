@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Expense Tracker</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <div class="totals totals1">
+
+            <div class="amountdetails">
+                Total Profit:
+                <span id="tp">0</span>
+            </div>
+
+            <div class="amountdetails">
+                Total Expense:
+                <span id="te">0</span>
+            </div>
+
+        </div>
+
+        <div class="totals totals2">
+
+            <div class="amountdetails">
+                Total Loss:
+                <span id="tl">0</span>
+            </div>
+
+            <div class="amountdetails">
+                Total Income:
+                <span id="ti">0</span>
+            </div>
+
+        </div>
+
+        <form onsubmit="return false">
+
+            <label for="pn">
+
+                <div class="title">
+                    Enter Product Name
+                </div>
+
+                <input 
+                    type="text"
+                    id="pn"
+                    placeholder="Enter Product Name"
+                >
+
+            </label>
+
+            <label for="a">
+
+                <div class="title">
+                    Enter Amount
+                </div>
+
+                <input 
+                    type="number"
+                    id="a"
+                    placeholder="Enter Amount"
+                >
+
+            </label>
+
+            <div class="btndiv">
+
+                <button onclick="calculation('green')">
+                    Sale
+                </button>
+
+                <button onclick="calculation('red')">
+                    Buy
+                </button>
+
+            </div>
+
+        </form>
+
+        <table>
+
+            <thead>
+
+                <tr>
+
+                    <th>S.no</th>
+                    <th>Item Name</th>
+                    <th>Amount</th>
+                    <th>Action</th>
+
+                </tr>
+
+            </thead>
+
+            <tbody id="tbody">
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+    <script src="app.js"></script>
+
+</body>
+
+</html>
